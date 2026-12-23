@@ -1,0 +1,80 @@
+[
+  {
+    "concurrency": 8,
+    "success": 96,
+    "failed": 0,
+    "runtime_s": 2.9779188020620495,
+    "qps": 32.23727924801883,
+    "output_tps": 769.3292370542827,
+    "mean_latency_ms": 231.56170310782423,
+    "p95_latency_ms": 290.2307002223097,
+    "mean_ttft_ms": 53.193905914667994,
+    "mean_tpot_ms": 7.80034062207167,
+    "run": 1
+  },
+  {
+    "concurrency": 16,
+    "success": 96,
+    "failed": 0,
+    "runtime_s": 1.975538156926632,
+    "qps": 48.59435372756775,
+    "output_tps": 1159.684004061018,
+    "mean_latency_ms": 288.8313322134006,
+    "p95_latency_ms": 356.0645019169897,
+    "mean_ttft_ms": 85.13890471173606,
+    "mean_tpot_ms": 8.908327600569278,
+    "run": 2
+  },
+  {
+    "concurrency": 32,
+    "success": 96,
+    "failed": 0,
+    "runtime_s": 1.468181001022458,
+    "qps": 65.38703329708292,
+    "output_tps": 1560.4343050376767,
+    "mean_latency_ms": 393.5319826705381,
+    "p95_latency_ms": 499.4146196404472,
+    "mean_ttft_ms": 151.52990918674428,
+    "mean_tpot_ms": 10.589254244389458,
+    "run": 3
+  },
+  {
+    "concurrency": 32,
+    "success": 96,
+    "failed": 0,
+    "runtime_s": 1.4161389621440321,
+    "qps": 67.78995745915793,
+    "output_tps": 1617.779088947196,
+    "mean_latency_ms": 383.37261254734284,
+    "p95_latency_ms": 502.76070134714246,
+    "mean_ttft_ms": 141.15527707811756,
+    "mean_tpot_ms": 10.59849901329457,
+    "run": 4
+  },
+  {
+    "concurrency": 16,
+    "success": 96,
+    "failed": 0,
+    "runtime_s": 1.9416834809817374,
+    "qps": 49.44163193450114,
+    "output_tps": 1179.903945436897,
+    "mean_latency_ms": 285.2484972415065,
+    "p95_latency_ms": 361.70969757949933,
+    "mean_ttft_ms": 77.49865275642757,
+    "mean_tpot_ms": 9.084481922812337,
+    "run": 5
+  },
+  {
+    "concurrency": 8,
+    "success": 96,
+    "failed": 0,
+    "runtime_s": 2.9895430610049516,
+    "qps": 32.111930833914485,
+    "output_tps": 766.3378493801885,
+    "mean_latency_ms": 233.1324598150483,
+    "p95_latency_ms": 279.9268265371211,
+    "mean_ttft_ms": 52.180953236529604,
+    "mean_tpot_ms": 7.913848746597924,
+    "run": 6
+  }
+]

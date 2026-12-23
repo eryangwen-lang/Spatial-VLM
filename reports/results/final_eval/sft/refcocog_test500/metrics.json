@@ -1,0 +1,18 @@
+{
+  "engine": "vllm",
+  "model": "spatial-vlm",
+  "dataset": "data/processed/final_eval/refcocog_test500.jsonl",
+  "num_samples": 500,
+  "acc_at_0.5": 0.876,
+  "acc_at_0.75": 0.804,
+  "mean_iou": 0.8126407601068238,
+  "valid_json_rate": 0.998,
+  "mean_latency_ms": 223.57227457454428,
+  "p50_latency_ms": 222.99619496334344,
+  "p95_latency_ms": 242.97858201898632,
+  "mean_prompt_tokens": 325.958,
+  "mean_completion_tokens": 23.72,
+  "total_runtime_s": 111.8990554139018,
+  "request_throughput": 4.468312964310174,
+  "concurrency": 1
+}

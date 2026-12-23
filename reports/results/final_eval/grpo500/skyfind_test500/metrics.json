@@ -1,0 +1,18 @@
+{
+  "engine": "vllm",
+  "model": "spatial-vlm",
+  "dataset": "data/processed/final_eval/skyfind_test500.jsonl",
+  "num_samples": 500,
+  "acc_at_0.5": 0.878,
+  "acc_at_0.75": 0.722,
+  "mean_iou": 0.7468409135957852,
+  "valid_json_rate": 1.0,
+  "mean_latency_ms": 414.11103527992964,
+  "p50_latency_ms": 399.0075601032004,
+  "p95_latency_ms": 522.0138632692391,
+  "mean_prompt_tokens": 2045.492,
+  "mean_completion_tokens": 23.734,
+  "total_runtime_s": 207.26740786293522,
+  "request_throughput": 2.4123426116789535,
+  "concurrency": 1
+}
